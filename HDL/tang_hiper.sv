@@ -1,20 +1,36 @@
+//////////////////////////////////////////////////////////////////////////////////
+// Module Name: tang_hiper
+// Description: Modulo principal (top) que aproxima la tangente hiperbolica en
+//              punto fijo mediante su desarrollo en serie de Taylor:
+//                  tanh(x) ~ x + a3*x^3 + a5*x^5   (a3 = -1/3, a5 = 2/15)
+//              El dato de entrada se registra en un flip-flop. A partir de el, cinco
+//              multiplicadores (multi) calculan x^2, x^3, x^5, a3*x^3 y a5*x^5, y
+//              un sumador de tres operandos (Sumador) obtiene el resultado. La
+//              salida se registra en otro flip-flop, sincronizada con el flanco de
+//              subida de clk. El reset (rst_n) es asincrono y activo a nivel bajo.
+//////////////////////////////////////////////////////////////////////////////////
 module tang_hiper #(
-    parameter N = 8,
-    parameter M = 7
+    parameter DATA_WIDTH = 8,
+    parameter COEF_WIDTH = 7
 )
 (   
-    input logic signed [1:-N] data_in,
-    //input logic signed [0:-M] coef, FIJOS DECLARAR COMO CONSTANTES LOGICAS
-    output logic signed [1:-N] tang_out
+    input logic  clk, rst_n,
+    input logic  signed [1:-DATA_WIDTH] data_in,
+    output logic signed [1:-DATA_WIDTH] tang_out
 );
 
-logic signed [1:-N] x;
-logic signed [1:-N] aux_out;
+logic signed [0:-DATA_WIDTH] x; //Entrada y entrada al sumador
+logic signed [0:-DATA_WIDTH] aux_out; 
+logic signed [0:-DATA_WIDTH] op2; //Entrada sumador
+logic signed [0:-DATA_WIDTH] op3; //Entrada sumador
+logic signed [0:-DATA_WIDTH] x2;
+logic signed [0:-DATA_WIDTH] x3;
+logic signed [0:-DATA_WIDTH] x5;
 
-// Coeficientes son constantes declararlos
-// NO EXISTE -0 como poner en negativo
-logic signed [0:-M] a3 = 11010101;   
-logic signed [0:-M] a5 = ;  
+// Coeficientes constantes en formato Q1.7 ([0:-COEF_WIDTH] = 8 bits con signo)
+// Valor entero = coeficiente * 2^7, redondeado y en complemento a 2
+localparam logic signed [0:-COEF_WIDTH] A3 = 8'sb1_1010101; // -43/128 = -0,3359 (~ -1/3)
+localparam logic signed [0:-COEF_WIDTH] A5 = 8'sb0_0010001; //  17/128 =  0,1328 (~ 2/15)
 
 // Sincronizar el dato de entrada con el reloj
 always_ff @(posedge clk, negedge rst_n)
@@ -30,10 +46,6 @@ end
 // OPERACION: cinco multiplicadores y dos sumadores 
 // Combinacional
 // Calcular el tiempo que tardaremos en realizar operacion -- Restriccion del ciclo de reloj
-
-always_comb begin
-    
-end
 
 // PIPELINE
 // Sincronizar operaciones con el reloj a la salida de la multiplicacion
@@ -61,4 +73,40 @@ begin
     end
 end
 
-end module
+multi #(.DATA_WIDTH(DATA_WIDTH), .OP1_WIDTH(DATA_WIDTH)) Multi1(
+    .x1(x),
+    .x2(x),
+    .y(x2)
+);
+
+multi #(.DATA_WIDTH(DATA_WIDTH), .OP1_WIDTH(DATA_WIDTH)) Multi2(
+    .x1(x),
+    .x2(x2),
+    .y(x3)
+);
+
+multi #(.DATA_WIDTH(DATA_WIDTH), .OP1_WIDTH(DATA_WIDTH)) Multi3(
+    .x1(x2),
+    .x2(x3),
+    .y(x5)
+);
+
+multi #(.DATA_WIDTH(DATA_WIDTH), .OP1_WIDTH(COEF_WIDTH))Multi4(
+    .x1(A3), //a
+    .x2(x3), //x
+    .y(op2)
+);
+
+multi #(.DATA_WIDTH(DATA_WIDTH), .OP1_WIDTH(COEF_WIDTH))Multi5(
+    .x1(A5), //a
+    .x2(x5), //x
+    .y(op3)
+);
+
+Sumador sumador (
+    .operando_1(x),
+    .operando_2(op2),
+    .operando_3(op3),
+    .resultado_suma(aux_out)
+);
+endmodule
