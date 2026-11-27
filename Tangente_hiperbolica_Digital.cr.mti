@@ -10,19 +10,19 @@ QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
 Top level modules:
 	Sumador
 
-} {} {}} C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/multipli.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/multipli.sv
+} {} {}} C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/test_tang_hiper.sv {0 {vlog -work work -vopt -sv -stats=none C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/test_tang_hiper.sv
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+-- Compiling program test_tang_hiper
+** Error: (vlog-13069) C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/test_tang_hiper.sv(3): near ",": syntax error, unexpected ',', expecting IDENTIFIER or '.'.
+
+} {4.0 5.0} {}} C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/multipli.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/multipli.sv
 QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
 -- Compiling module multi
 
 Top level modules:
 	multi
 
-} {} {}} C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/test_tang_hiper.sv {0 {vlog -work work -vopt -sv -stats=none C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/test_tang_hiper.sv
-QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
--- Compiling program test_tang_hiper
-** Error: (vlog-13069) C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/test_tang_hiper.sv(3): near ",": syntax error, unexpected ',', expecting IDENTIFIER or '.'.
-
-} {4.0 5.0} {}} C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/tang_hiper.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/tang_hiper.sv
+} {} {}} C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/tang_hiper.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/tang_hiper.sv
 QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
 -- Compiling module tang_hiper
 
