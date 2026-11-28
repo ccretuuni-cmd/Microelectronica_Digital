@@ -1,10 +1,17 @@
+import tg_pkg::*;
 module tb_tang_hiper;
 
   logic clk;
-  localparam TCLK = 50 ns;
+  localparam TCLK = 50ns;
+  
+  tangente_bus tang_bus(clk);
 
-  test_tang_hiper Test_Tg_H(
+  tang_hiper tangente (
+    .tgif(tang_bus.tg)
+  );
 
+  test_tang_hiper testTANG(
+    .tgif(tang_bus.test)
   );
 
   initial begin

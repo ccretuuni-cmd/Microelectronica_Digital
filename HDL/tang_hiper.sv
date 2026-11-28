@@ -9,14 +9,9 @@
 //              salida se registra en otro flip-flop, sincronizada con el flanco de
 //              subida de clk. El reset (rst_n) es asincrono y activo a nivel bajo.
 //////////////////////////////////////////////////////////////////////////////////
-module tang_hiper #(
-    parameter DATA_WIDTH = 8,
-    parameter COEF_WIDTH = 7
-)
-(   
-    input logic  clk, rst_n,
-    input logic  signed [1:-DATA_WIDTH] data_in,
-    output logic signed [1:-DATA_WIDTH] tang_out
+import tg_pkg::*;
+module tang_hiper (
+    tangente_bus.tg tgif
 );
 
 logic signed [0:-DATA_WIDTH] x; //Entrada y entrada al sumador
@@ -33,45 +28,38 @@ localparam logic signed [0:-COEF_WIDTH] A3 = 8'sb1_1010101; // -43/128 = -0,3359
 localparam logic signed [0:-COEF_WIDTH] A5 = 8'sb0_0010001; //  17/128 =  0,1328 (~ 2/15)
 
 // Sincronizar el dato de entrada con el reloj
-always_ff @(posedge clk, negedge rst_n)
+always_ff @(posedge tgif.clk, negedge tgif.rst_n)
 begin
 
-    if (~rst_n) begin
+    if (~tgif.rst_n) begin
         x <= '0;
     end else begin
-        x <= data_in;
+        if (tgif.we) begin
+            x <= tgif.data_in;
+        end
+    end
+end
+
+// Sincronizar la salida de la operacion con rising clk
+always_ff @(posedge tgif.clk, negedge tgif.rst_n)
+begin
+
+    if (~tgif.rst_n) begin
+        tgif.tang_out <= '0;
+    end else begin
+        tgif.tang_out <= aux_out;
     end
 end
 
 // OPERACION: cinco multiplicadores y dos sumadores 
 // Combinacional
-// Calcular el tiempo que tardaremos en realizar operacion -- Restriccion del ciclo de reloj
 
-// PIPELINE
+// Calcular el tiempo que tardaremos en realizar operacion -- Restricion del ciclo de reloj
+
+// PIPELINE ()
 // Sincronizar operaciones con el reloj a la salida de la multiplicacion
 //       La multiplicacion de los coeficientes con los datos son dependientes del reloj
 //       
-
-always_ff @(posedge clk, negedge rst_n)
-begin
-
-    if (~rst_n) begin
-        x <= '0;
-    end else begin
-        x <= data_in;
-    end
-end
-
-// Sincronizar la salida de la operacion con rising clk
-always_ff @(posedge clk, negedge rst_n)
-begin
-
-    if (~rst_n) begin
-        tang_out <= '0;
-    end else begin
-        tang_out <= aux_out;
-    end
-end
 
 multi #(.DATA_WIDTH(DATA_WIDTH), .OP1_WIDTH(DATA_WIDTH)) Multi1(
     .x1(x),
@@ -109,4 +97,5 @@ Sumador sumador (
     .operando_3(op3),
     .resultado_suma(aux_out)
 );
+
 endmodule

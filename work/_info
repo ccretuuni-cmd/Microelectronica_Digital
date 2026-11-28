@@ -9,79 +9,297 @@ z2
 !i10f 100
 cModel Technology
 dC:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/EJERCICIOS_CLASE/EJ3_Transaction
+Xinterface_tg_sv_unit
+Z0 2C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/interface_tg.sv
+Z1 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z2 DXx4 work 6 tg_pkg 0 22 1GVd79Od65`@YY7Z4ZezZ0
+Z3 !s110 1795867769
+VLmo5APV>GbAT:nZU`me3U1
+r1
+!s85 0
+!i10b 1
+!s100 Qf9?mVGkN@EB8P6OVOAFd0
+ILmo5APV>GbAT:nZU`me3U1
+!i103 1
+S1
+Z4 dC:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL
+Z5 w1795867737
+Z6 8C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/interface_tg.sv
+Z7 FC:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/interface_tg.sv
+!i122 33
+Z8 L0 1 0
+Z9 OL;L;2024.1;79
+31
+Z10 !s108 1795867769.000000
+!s107 C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/interface_tg.sv|
+Z11 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/interface_tg.sv|
+!i113 0
+Z12 o-work work -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z13 tCvgOpt 0
 vmulti
 2C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/multipli.sv
-Z0 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
-Z1 !s110 1795715576
+R1
+Z14 !s110 1795867768
 !i10b 1
 !s100 G[O<HzQ4D06O2kD^0k:Ek2
 IzDRK6Z1eSYOdL_>;CPizH3
 S1
-Z2 dC:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL
+R4
 w1795715562
 8C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/multipli.sv
 FC:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/multipli.sv
-!i122 0
+!i122 28
 L0 11 17
-Z3 VDg1SIo80bB@j0V0VzS_@n1
-Z4 OL;L;2024.1;79
+Z15 VDg1SIo80bB@j0V0VzS_@n1
+R9
 r1
 !s85 0
 31
-Z5 !s108 1795715576.000000
+Z16 !s108 1795867768.000000
 !s107 C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/multipli.sv|
 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/multipli.sv|
 !i113 0
-Z6 o-work work -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
-Z7 tCvgOpt 0
+R12
+R13
 vSumador
 2C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/Sumador.sv
-R0
 R1
+R14
 !i10b 1
 !s100 :l=P9eQ8W^hWkQ??iQ;T22
 I^0eUKd0ee;Tm3EWN_Y?_g1
 S1
-R2
+R4
 w1795714923
 8C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/Sumador.sv
 FC:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/Sumador.sv
-!i122 1
+!i122 29
 L0 26 19
-R3
-R4
+R15
+R9
 r1
 !s85 0
 31
-R5
+R16
 !s107 C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/Sumador.sv|
 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/Sumador.sv|
 !i113 0
-R6
-R7
+R12
+R13
 n@sumador
 vtang_hiper
-2C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/tang_hiper.sv
+Z17 2C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/tang_hiper.sv
+R1
+R2
+DXx4 work 18 tang_hiper_sv_unit 0 22 Gj`3@njm^?D=jMYfX@1gX2
+R14
+R15
+r1
+!s85 0
+!i10b 1
+!s100 R:79FhoSNZW:A72Vo<O_j0
+I]AMl>VJC^;lc7e?a>5iPC1
+!s105 tang_hiper_sv_unit
+S1
+R4
+Z18 w1795867061
+Z19 8C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/tang_hiper.sv
+Z20 FC:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/tang_hiper.sv
+!i122 30
+L0 13 89
+R9
+31
+R16
+Z21 !s107 C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/tang_hiper.sv|
+Z22 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/tang_hiper.sv|
+!i113 0
+R12
+R13
+Xtang_hiper_sv_unit
+R17
+R1
+R2
+R14
+VGj`3@njm^?D=jMYfX@1gX2
+r1
+!s85 0
+!i10b 1
+!s100 :SPPemoYETSHZRc`[`7o83
+IGj`3@njm^?D=jMYfX@1gX2
+!i103 1
+S1
+R4
+R18
+R19
+R20
+!i122 30
+L0 12 0
+R9
+31
+R16
+R21
+R22
+!i113 0
+R12
+R13
+Ytangente_bus
 R0
 R1
-!i10b 1
-!s100 e5DQ5YlCUTbQ0B7TIEnF;3
-I9`[:Uz^TJLSX4;7Icc5aM2
-S1
 R2
-w1795715539
-8C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/tang_hiper.sv
-FC:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/tang_hiper.sv
-!i122 2
-L0 12 101
+DXx4 work 20 interface_tg_sv_unit 0 22 Lmo5APV>GbAT:nZU`me3U1
 R3
+R15
+r1
+!s85 0
+!i10b 1
+!s100 jc193Q>9ngb]DBXG5domg0
+Imaeo:Qz:6jd<IGZX:>:?>0
+!s105 interface_tg_sv_unit
+S1
 R4
+R5
+R6
+R7
+!i122 33
+L0 2 0
+R9
+31
+R10
+Z23 !s107 C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/interface_tg.sv|
+R11
+!i113 0
+R12
+R13
+vtb_tang_hiper
+Z24 2C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/tb_tang_hiper.sv
+R1
+R2
+DXx4 work 21 tb_tang_hiper_sv_unit 0 22 mY7b?PkL5oj9jO81GhzoZ0
+R14
+R15
+r1
+!s85 0
+!i10b 1
+!s100 cMHZbA@H6ZO>3=fI3NXmo0
+IGMbVOATzmQXCgRg0^TYQm2
+!s105 tb_tang_hiper_sv_unit
+S1
+R4
+Z25 w1795867214
+Z26 8C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/tb_tang_hiper.sv
+Z27 FC:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/tb_tang_hiper.sv
+!i122 26
+L0 2 23
+R9
+31
+Z28 !s108 1795867767.000000
+Z29 !s107 C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/tb_tang_hiper.sv|
+Z30 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/tb_tang_hiper.sv|
+!i113 0
+R12
+R13
+Xtb_tang_hiper_sv_unit
+R24
+R1
+R2
+R14
+VmY7b?PkL5oj9jO81GhzoZ0
+r1
+!s85 0
+!i10b 1
+!s100 J>UP?>ObUSG_Mn1JW3nFV0
+ImY7b?PkL5oj9jO81GhzoZ0
+!i103 1
+S1
+R4
+R25
+R26
+R27
+!i122 26
+R8
+R9
+31
+R28
+R29
+R30
+!i113 0
+R12
+R13
+4test_tang_hiper
+2C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/test_tang_hiper.sv
+R1
+R14
+!i10b 1
+!s100 ZUbzc]EbCa0C``ojMzFjn0
+I74]Df5CQfL]BzT=:knboY2
+S1
+R4
+w1795863668
+8C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/test_tang_hiper.sv
+FC:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/test_tang_hiper.sv
+!i122 27
+R8
+R15
+R9
 r1
 !s85 0
 31
-R5
-!s107 C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/tang_hiper.sv|
-!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/HDL/tang_hiper.sv|
+R16
+!s107 C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/test_tang_hiper.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/test_tang_hiper.sv|
 !i113 0
-R6
-R7
+R12
+R13
+Xtg_pkg
+2C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/tg_pkg.sv
+R1
+R14
+!i10b 1
+!s100 ;dfYzaKK`ePh;fYEcBanT0
+I1GVd79Od65`@YY7Z4ZezZ0
+S1
+R4
+w1795866184
+8C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/tg_pkg.sv
+FC:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/tg_pkg.sv
+Z31 FC:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/tg_transaction.svh
+!i122 31
+R8
+V1GVd79Od65`@YY7Z4ZezZ0
+R9
+r1
+!s85 0
+31
+R16
+!s107 C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/tg_transaction.svh|C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/tg_pkg.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/tg_pkg.sv|
+!i113 0
+R12
+R13
+Xtg_transaction_svh_unit
+2C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/tg_transaction.svh
+R1
+R2
+R14
+V<<E29YdD8AGDGAZP`27dz0
+r1
+!s85 0
+!i10b 1
+!s100 BAMX1l6@TfMK@;VQV>6A=2
+I<<E29YdD8AGDGAZP`27dz0
+!i103 1
+S1
+R4
+w1795864036
+8C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/tg_transaction.svh
+R31
+!i122 32
+L0 5 0
+R9
+31
+R16
+!s107 C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/tg_transaction.svh|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/jucho/Documents/MASTER/MICROELECTRONICA_DIGITAL/LAB_MICRO_DIGITAL/TEST/tg_transaction.svh|
+!i113 0
+R12
+R13

@@ -1,8 +1,8 @@
 program automatic test_tang_hiper(
-    input logic clk,
-    input logic ,
-
+    tangente_bus.test tgif
 );
+
+
 
 
 
